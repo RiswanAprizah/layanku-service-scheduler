@@ -13,7 +13,7 @@ import type { ReactNode } from "react";
 import { BrandMark } from "@/components/brand";
 
 interface NavItem {
-  to: LinkProps["to"];
+  to: NonNullable<LinkProps["to"]>;
   label: string;
   icon: LucideIcon;
   exact: boolean;
